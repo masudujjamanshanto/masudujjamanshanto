@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masudujjamanshanto.github.io/masudujjamanshanto/sitemap.xml

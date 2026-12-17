@@ -1,4 +1,5 @@
 name: Deploy author website to GitHub Pages
+# Retry deployment cleanly after a transient GitHub Pages artifact lookup failure.
 
 on:
   push:
